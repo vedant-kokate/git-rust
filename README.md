@@ -1,5 +1,3 @@
-[![progress-banner](https://backend.codecrafters.io/progress/git/0e8452c3-5f9b-4f2d-8a69-13887971a208)](https://app.codecrafters.io/users/vedant-kokate?r=2qF)
-
 # Git in Rust
 
 A small Git written from scratch in Rust, in about 550 lines. It stores objects in the same format as real Git, so the two can read each other's objects. It can also clone a repository from GitHub over HTTP, including unpacking the packfile and rebuilding objects stored as deltas.
@@ -77,3 +75,5 @@ Requires Rust 1.96 or newer (edition 2024). `your_program.sh` builds a release b
 mkdir /tmp/playground && cd /tmp/playground
 /path/to/this/repo/your_program.sh init
 ```
+
+[![progress-banner](https://backend.codecrafters.io/progress/git/0e8452c3-5f9b-4f2d-8a69-13887971a208)](https://app.codecrafters.io/users/vedant-kokate?r=2qF)
